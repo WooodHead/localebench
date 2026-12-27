@@ -137,7 +137,7 @@ header.nav {
 .feat h3 { margin: 0 0 6px; font-size: 16px; color: var(--primary); }
 .feat p { margin: 0; color: var(--muted); font-size: 14px; }
 .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
-.lb-card .table-wrap { border: none; border-radius: 0; background: transparent; }
+.lb-card .table-wrap, .article-wrap .table-wrap { border: none; border-radius: 0; background: transparent; }
 table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
 th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); background: var(--soft); }
