@@ -1,0 +1,26 @@
+name = "localebench"
+main = "worker.mjs"
+compatibility_date = "2025-12-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*", "/share/*", "/zh/share/*"]
+
+[env.prod]
+name = "localebench"
+routes = [
+  { pattern = "localebench.windseed.app/*", zone_name = "windseed.app" }
+]
+
+[env.prod.vars]
+WINDSEED_ACCOUNT_ORIGIN = "https://windseed.app"
+
+[[env.prod.d1_databases]]
+binding = "DB"
+database_name = "localebench-db"
+database_id = "0435abda-6eb0-4e26-bb93-8c800e1e7401"
+
+[[env.prod.services]]
+binding = "WINDSEED_AUTH"
+service = "windseed-app"
